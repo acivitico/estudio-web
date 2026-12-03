@@ -10,7 +10,7 @@ Sitio de la software boutique detrás de dCOA y TALG. Entidad legal: Civitico y 
 - [x] 2. Identidad visual provisoria: oscuro técnico (fondo #0C0E0D, texto #E8EAE6, gris #6B706C, acento lima #C8F031), Space Grotesk + JetBrains Mono. Colores en `globals.css`; logo zero9.studio en `components/Logo.tsx` (".studio" en gris, misma línea y tamaño legible; `withStudio={false}` deja solo zero9), favicon en `public/icon.svg` y `public/favicon.ico`.
 - [x] 3. Menú, botones y portada.
 - [x] 4. Secciones y textos (es/en): Servicios (con oferta para galerías), Trabajos (dCOA y Vernissage), Cómo trabajamos, Estudio, Contacto. Textos a perfilar.
-- [ ] 5. Publicación. La versión con zero9 (logo, favicon y correo) está publicada en https://estudio-web.acivitico.workers.dev desde el 23/11/2026. Falta conectar zero9.studio a esa publicación y activar el reenvío de info@zero9.studio, que hasta entonces no recibe correos.
+- [x] 5. Publicación: sitio en https://zero9.studio (Cloudflare Workers) desde el 02/12/2026. Correo en Zoho Mail, plan gratuito, cuenta propia de zero9 (separada de las de civitico.uy y dcoa.art): buzón ac@zero9.studio con alias info@zero9.studio. MX, SPF y DKIM cargados en Cloudflare desde Zoho; DMARC (`_dmarc`, `p=none`) cargado a mano. No activar el reenvío de correo de Cloudflare: choca con los MX de Zoho.
 
 ## Decisiones
 
@@ -52,7 +52,8 @@ Sitio de la software boutique detrás de dCOA y TALG. Entidad legal: Civitico y 
 
 ## Pendientes conocidos
 
-- Dominio: comprar zero9.studio (y cero9.studio para redirigir) en Cloudflare. Hasta entonces info@zero9.studio no recibe correos: al comprarlo, activar el reenvío de correo de Cloudflare. Ese día se publica el cambio completo.
+- Dominio: evaluar comprar cero9.studio para redirigir a zero9.studio.
+- Correo: si el correo gana peso comercial, evaluar unificar los tres dominios (civitico.uy, dcoa.art, zero9.studio) en una cuenta paga de Zoho (Mail Lite, con IMAP).
 - Después de publicar: asistente de IA (tech advisor) y WhatsApp con IA, siempre identificándose como asistente, sin dar precios ni plazos, derivando a Alfredo.
 - Trabajos: sumar nuevos casos solo cuando haya más desarrollos terminados.
 
