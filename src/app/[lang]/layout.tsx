@@ -23,6 +23,8 @@ export async function generateStaticParams() {
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
   return {
+    // Base para que canonical, hreflang y demás URLs salgan completas.
+    metadataBase: new URL(site.url),
     title: site.name,
     description: dict.meta.description,
     icons: { icon: "/icon.svg" },
