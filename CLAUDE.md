@@ -56,5 +56,6 @@ Sitio de la software boutique detrás de dCOA y TALG. Entidad legal: Civitico y 
 - Correo: si el correo gana peso comercial, evaluar unificar los tres dominios (civitico.uy, dcoa.art, zero9.studio) en una cuenta paga de Zoho (Mail Lite, con IMAP).
 - Después de publicar: asistente de IA (tech advisor) y WhatsApp con IA, siempre identificándose como asistente, sin dar precios ni plazos, derivando a Alfredo.
 - Trabajos: sumar nuevos casos solo cuando haya más desarrollos terminados.
+- Clave de API de Claude `zero9-whatsapp` (espacio de trabajo `zero9-whatsapp` en la Console, sin vencimiento, creada el 13/12/2026): renovarla una vez al año, antes del 13/12/2027, o enseguida si se sospecha una filtración. Crear la nueva, cargarla como secreto en el Worker del repositorio `zero9-whatsapp` y recién después desactivar la anterior.
 
 - `npm audit` marca 3 avisos moderados (glob/minimatch) dentro de `@opennextjs/cloudflare`. Solo se usan al armar el sitio, no en el sitio publicado. Revisar cuando el adaptador se actualice.
