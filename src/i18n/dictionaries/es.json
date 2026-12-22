@@ -86,6 +86,10 @@
         ],
         "links": [
           {
+            "label": "Sitio",
+            "href": "https://vernissage.software/es/"
+          },
+          {
             "label": "Ver Vernissage en uso",
             "href": "https://www.theartlabgalleries.com"
           }
