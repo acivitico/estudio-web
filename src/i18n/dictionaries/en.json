@@ -76,7 +76,7 @@
         "eyebrow": "Our own product · Gallery platform",
         "summary": "A modular platform for art galleries. Start with the essentials and add modules when you need them, without rebuilding the site.",
         "problem": "Template-built sites don't understand the art world: they can't handle editions, numbered copies, artwork sheets or private inquiries. And every major change means starting over.",
-        "solution": "A shared core plus modules switched on per gallery. The core includes a filterable catalog, works with unique codes, a PDF sheet with QR code, artist pages with CVs, inquiries and a newsletter, in English and Spanish, with its own design for each gallery, online-only or with a physical space. Modules add on top: limited editions by copy and by size, and coming soon print-on-demand with a cart, certificates of authenticity with dCOA, exhibitions with a guided walk-through and AI translation. After setup, the gallery runs it on its own. You don't buy a website: you subscribe to the platform with a monthly fee based on your modules, plus a one-time setup. Hosting, security and updates are included.",
+        "solution": "A shared core plus modules switched on per gallery. The core includes a filterable catalog, works with unique codes, a PDF sheet with QR code, artist pages with CVs, inquiries and a newsletter, in English and Spanish, with its own design for each gallery, online-only or with a physical space. Modules add on top: limited editions by copy and by size, print-on-demand with a cart and online payment, online auctions, an AI assistant that replies in each visitor's language, AI drafts of curatorial texts, articles, social media and certificates of authenticity with dCOA. Coming soon: exhibitions with a guided walk-through. After setup, the gallery runs it on its own. You don't buy a website: you subscribe to the platform with a monthly fee based on your modules, plus a one-time setup. Hosting, security and updates are included.",
         "stack": [
           "Next.js",
           "Supabase",
@@ -90,7 +90,7 @@
             "href": "https://vernissage.software/en/"
           },
           {
-            "label": "See Vernissage live",
+            "label": "Platform",
             "href": "https://www.theartlabgalleries.com"
           }
         ]

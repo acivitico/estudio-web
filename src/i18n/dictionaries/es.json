@@ -76,7 +76,7 @@
         "eyebrow": "Producto propio · Plataforma para galerías",
         "summary": "Plataforma modular para galerías de arte. Empiezas con lo esencial y sumas módulos cuando los necesitas, sin rehacer el sitio.",
         "problem": "Los sitios hechos con plantillas no entienden el mundo del arte: no manejan ediciones, ejemplares, fichas técnicas ni consultas privadas. Y cada cambio grande obliga a empezar de nuevo.",
-        "solution": "Una base común y módulos que se activan por galería. La base incluye catálogo con filtros, obras con código único, ficha en PDF con QR, artistas con CV, consultas y newsletter, en español e inglés y con un diseño propio para cada galería, solo en línea o con sala física. Sobre ella se suman módulos: ediciones limitadas por ejemplar y por tamaño, y próximamente impresiones bajo demanda con carrito, certificados de autenticidad con dCOA, exhibiciones con recorrido guiado y traducción con IA. Después de la puesta a punto, la galería la administra sola. No se compra un sitio: se contrata la plataforma con una cuota mensual según los módulos, más una instalación única. Hosting, seguridad y actualizaciones están incluidos.",
+        "solution": "Una base común y módulos que se activan por galería. La base incluye catálogo con filtros, obras con código único, ficha en PDF con QR, artistas con CV, consultas y newsletter, en español e inglés y con un diseño propio para cada galería, solo en línea o con sala física. Sobre ella se suman módulos: ediciones limitadas por ejemplar y por tamaño, impresiones bajo demanda con carrito y pago en línea, subastas en línea, un asistente con IA que atiende en el idioma de cada visitante, borradores de textos curatoriales con IA, artículos, redes sociales y certificados de autenticidad con dCOA. Próximamente, exhibiciones con recorrido guiado. Después de la puesta a punto, la galería la administra sola. No se compra un sitio: se contrata la plataforma con una cuota mensual según los módulos, más una instalación única. Hosting, seguridad y actualizaciones están incluidos.",
         "stack": [
           "Next.js",
           "Supabase",
@@ -90,7 +90,7 @@
             "href": "https://vernissage.software/es/"
           },
           {
-            "label": "Ver Vernissage en uso",
+            "label": "Plataforma",
             "href": "https://www.theartlabgalleries.com"
           }
         ]
