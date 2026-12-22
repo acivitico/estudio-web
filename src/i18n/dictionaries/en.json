@@ -86,6 +86,10 @@
         ],
         "links": [
           {
+            "label": "Website",
+            "href": "https://vernissage.software/en/"
+          },
+          {
             "label": "See Vernissage live",
             "href": "https://www.theartlabgalleries.com"
           }
